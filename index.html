@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Praktyczny przewodnik po wolontariacie senioralnym i działaniach na rzecz przyrody. Pobierz bezpłatny katalog PDF.">
+<title>Wolontariat senioralny blisko ludzi i przyrody</title>
+<style>
+:root {
+  color-scheme: light;
+  --forest: #174e3c;
+  --leaf: #2f7454;
+  --moss: #eaf2e9;
+  --paper: #ffffff;
+  --ink: #20312a;
+  --muted: #4b5c53;
+  --line: #cbd9ce;
+  --gold: #f2c66d;
+  --soft-gold: #fff7e6;
+  --width: 1080px;
+  --nav-overlap: 56px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #f7f9f6;
+  font: 18px/1.7 Arial, Helvetica, sans-serif;
+}
+a { color: #155d42; text-underline-offset: .18em; }
+a:hover { color: #0a3e2b; }
+a:focus-visible { outline: 3px solid #9a6410; outline-offset: 4px; }
+.wrap { width: min(var(--width), calc(100% - 40px)); margin-inline: auto; }
+.skip { position: absolute; left: -10000px; top: auto; }
+.skip:focus { left: 16px; top: 16px; z-index: 20; background: white; padding: 12px; }
+header { background: var(--forest); color: white; }
+.topline { padding: 15px 0; font-size: 15px; letter-spacing: .04em; }
+.hero {
+  min-height: 590px;
+  padding: 52px 0 58px;
+  background-color: #244b3e;
+  background-image: linear-gradient(90deg, rgba(14, 43, 32, .82) 0%, rgba(14, 43, 32, .58) 42%, rgba(14, 43, 32, .14) 100%), url("assets/photos/kampinos-forest.jpg");
+  background-size: cover;
+  background-position: center 53%;
+}
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; min-height: 480px; }
+.hero-copy { max-width: 740px; padding: 30px 34px; border-radius: 18px; background: rgba(15, 42, 32, .44); box-shadow: 0 18px 56px rgba(0, 0, 0, .13); }
+.eyebrow { color: #d3e6d6; font-size: 15px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+h1 { max-width: 760px; margin: 12px 0 18px; font-size: clamp(38px, 5vw, 58px); line-height: 1.08; letter-spacing: -.025em; }
+.hero p { max-width: 680px; margin: 0 0 22px; font-size: 22px; line-height: 1.55; color: #f2f7f2; }
+.hero .download { display: inline-block; padding: 13px 20px; background: var(--gold); color: #20312a; }
+.hero .download:hover { background: #ffda8b; color: #20312a; }
+.hero .fileinfo { margin-top: 9px; color: #f2f7f2; text-align: left; }
+.download {
+  display: block; padding: 15px 18px; border-radius: 9px;
+  background: #1d6848; color: white; text-align: center;
+  text-decoration: none; font-size: 20px; font-weight: 700;
+}
+.download:hover { background: #104c34; color: white; }
+.fileinfo { margin-top: 12px; color: var(--muted); font-size: 14px; text-align: center; }
+nav { position: relative; z-index: 5; margin-bottom: calc(0px - var(--nav-overlap)); background: transparent; }
+nav .wrap { display: flex; flex-wrap: wrap; gap: 8px 10px; padding-block: 8px; }
+nav a { display: inline-block; padding: 4px 9px; border: 1px solid rgba(255, 255, 255, .3); border-radius: 9px; background: rgba(13, 39, 29, .16); color: #f6f8f3; font-size: 16px; font-weight: 700; text-shadow: 0 1px 3px rgba(0, 0, 0, .85); }
+nav a:hover { background: rgba(13, 39, 29, .32); color: #ffda8b; }
+main { padding: 0 0 0; }
+section { scroll-margin-top: 24px; }
+.photo-band { position: relative; isolation: isolate; padding: 48px max(20px, calc((100% - var(--width)) / 2)); background-color: #0d271d; background-size: cover; background-position: center; color: white; }
+.photo-band::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, #0d271d 0%, rgba(13, 39, 29, 0) 15%, rgba(13, 39, 29, 0) 85%, #0d271d 100%), linear-gradient(90deg, rgba(13, 39, 29, .72), rgba(13, 39, 29, .43)); }
+.photo-band > * { position: relative; z-index: 1; }
+.photo-band h2 { color: white; }
+.photo-band .section-lead, .photo-band .checklist { color: #f6f8f3; text-shadow: 0 1px 3px rgba(0, 0, 0, .8); }
+.photo-band .project-facts dt { color: #eef5eb; }
+.photo-band .project-facts dd { color: white; }
+.photo-band .card, .photo-band .step, .photo-band .callout { color: #f6f8f3; background: rgba(13, 39, 29, .12); border-color: rgba(233, 245, 235, .42); text-shadow: 0 1px 3px rgba(0, 0, 0, .8); }
+.photo-band .card h3, .photo-band .step strong { color: #f0f6ee; text-shadow: 0 1px 3px rgba(0, 0, 0, .8); }
+.photo-band .callout { background: rgba(52, 43, 20, .14); border-color: rgba(242, 198, 109, .62); }
+.photo-band .callout h3 { color: #ffda8b; }
+.photo-band.intro { padding-block: 36px; padding-top: calc(36px + var(--nav-overlap)); }
+.photo-band.intro p { max-width: var(--width); margin: auto; padding: 30px 34px; border-left: 6px solid var(--gold); border-radius: 0 16px 16px 0; background: rgba(15, 42, 32, .14); color: white; text-shadow: 0 1px 3px rgba(0, 0, 0, .8); box-shadow: 0 14px 42px rgba(22, 43, 31, .19); }
+.photo-band.section { padding-block: 48px; }
+.photo-inset { float: right; width: 34%; max-width: 340px; min-width: 250px; margin: 4px 0 22px 26px; overflow: hidden; border: 1px solid rgba(255, 255, 255, .7); border-radius: 14px; background: rgba(13, 39, 29, .12); color: #f6f8f3; box-shadow: 0 12px 30px rgba(0, 0, 0, .2); }
+.photo-inset img { display: block; width: 100%; height: 380px; object-fit: cover; object-position: center 76%; }
+.photo-inset figcaption { padding: 11px 14px; background: rgba(13, 39, 29, .42); color: #f6f8f3; font-size: 14px; line-height: 1.45; text-shadow: 0 1px 3px rgba(0, 0, 0, .8); }
+.photo-seniorzy .callout { clear: both; }
+.photo-intro { background-image: url("assets/photos/kampinos-meadow.jpg"); background-position: center 46%; }
+.photo-wolontariat { background-image: url("assets/photos/seniors-checkers.jpg"); background-position: center 50%; }
+.photo-przyroda { background-image: url("assets/photos/forest-cleanup.jpg"); background-position: center 46%; }
+.photo-zarzadzanie { background-image: url("assets/photos/kampinos-opalen-glade.jpg"); background-position: center 61%; }
+.photo-seniorzy { background-image: url("assets/photos/kampinos-forest.jpg"); background-position: center 55%; }
+.photo-organizacje { background-image: url("assets/photos/senior-reading.jpg"); background-position: center 49%; }
+.photo-projekt { background-image: url("assets/photos/kampinos-meadow.jpg"); background-position: center 64%; }
+.photo-kpn { background-image: url("assets/photos/kampinos-forest.jpg"); background-position: center 66%; }
+.photo-cta { background-image: url("assets/photos/kampinos-opalen-glade.jpg"); background-position: center 53%; }
+.intro { padding: 0; border-left: 0; border-radius: 0; background-color: transparent; }
+.intro p { margin: 0; font-size: 20px; }
+h2 { color: var(--forest); font-size: clamp(28px, 3vw, 36px); line-height: 1.2; margin: 0 0 14px; }
+h3 { color: var(--forest); font-size: 22px; line-height: 1.3; margin: 0 0 8px; }
+.section { padding-top: 0; }
+.section-lead { max-width: 800px; color: var(--muted); font-size: 19px; margin: 0 0 24px; }
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.card { padding: 23px 24px; border: 1px solid var(--line); border-radius: 13px; background: var(--paper); }
+.card p { margin: 0; }
+.card p + p { margin-top: 10px; }
+.number { display: inline-grid; place-items: center; width: 35px; height: 35px; margin-bottom: 9px; border: 1px solid rgba(255, 255, 255, .4); border-radius: 50%; background: rgba(234, 242, 233, .16); color: white; font-weight: 700; }
+.wide { grid-column: 1 / -1; }
+.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; counter-reset: stage; }
+.step { min-height: 150px; padding: 18px; border-top: 4px solid var(--leaf); background: white; border-radius: 4px 4px 12px 12px; }
+.step strong { display: block; color: var(--forest); font-size: 18px; margin-bottom: 6px; }
+.callout { padding: 24px 26px; border: 1px solid #e8d39e; border-radius: 12px; background: var(--soft-gold); }
+.callout h3 { margin-bottom: 6px; }
+.callout p { margin: 0; }
+.checklist { padding-left: 24px; }
+.checklist li { padding-left: 5px; margin-bottom: 11px; }
+.project-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; margin: 16px 0 0; }
+.photo-band .project-facts { padding: 8px 20px; border: 1px solid rgba(220, 235, 222, .38); border-radius: 14px; background: rgba(13, 39, 29, .12); }
+.project-facts div { padding: 13px 0; border-top: 1px solid var(--line); }
+.photo-band .project-facts div { border-color: rgba(255, 255, 255, .32); }
+.project-facts dt { color: var(--muted); font-size: 15px; }
+.project-facts dd { margin: 3px 0 0; color: var(--forest); font-weight: 700; }
+.sources { font-size: 16px; }
+.sources li { margin-bottom: 10px; overflow-wrap: anywhere; }
+.end-cta { margin: 0; padding: 34px max(20px, calc((100% - var(--width)) / 2)); border-radius: 0; color: white; text-align: center; }
+.end-cta h2 { color: white; }
+.end-cta p { max-width: 760px; margin: 0 auto 18px; }
+.end-cta .download { max-width: 410px; margin: auto; background: var(--gold); color: #20312a; }
+.end-cta .download:hover { background: #ffda8b; }
+footer { padding: 28px 0; border-top: 1px solid var(--line); background: #f7f9f6; color: var(--muted); font-size: 15px; }
+footer details { margin-top: 16px; }
+footer li { margin-top: 7px; }
+@media (max-width: 760px) {
+  body { font-size: 17px; }
+  :root { --nav-overlap: 108px; }
+  .wrap { width: min(100% - 28px, var(--width)); }
+  .hero { min-height: 570px; padding: 30px 0; background-position: 58% center; }
+  .hero-grid, .cards, .project-facts { grid-template-columns: 1fr; }
+  .hero-grid { gap: 26px; }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wide { grid-column: auto; }
+  .hero-copy { padding: 24px 22px; background: rgba(15, 42, 32, .56); }
+  .photo-band { padding: 28px 14px; }
+  .photo-band.section { padding-block: 34px; }
+  .photo-band.intro { padding-block: 26px; padding-top: calc(26px + var(--nav-overlap)); }
+  .photo-band.intro p { padding: 23px; }
+  .photo-wolontariat { background-position: 58% 50%; }
+  .photo-inset { float: none; width: min(100%, 340px); margin: 0 auto 20px; }
+  .photo-inset img { height: 400px; object-position: center 78%; }
+}
+@media (max-width: 420px) {
+  :root { --nav-overlap: 145px; }
+  .steps { grid-template-columns: 1fr; }
+  nav .wrap { gap: 8px 16px; }
+}
+@media print {
+  body { background: white; font-size: 12pt; }
+  nav, .download-card, .end-cta .download { display: none; }
+  header { background: white; color: var(--ink); }
+  .hero p, .eyebrow { color: var(--ink); }
+  .hero { padding: 20px 0; }
+  .wrap { width: 100%; }
+  a { color: inherit; }
+  .photo-band, .hero { background-image: none; }
+  .photo-band, .photo-band h2, .photo-band .section-lead, .photo-band .checklist,
+  .photo-band .project-facts dt, .photo-band .project-facts dd { color: var(--ink); }
+  .photo-band::before { display: none; }
+  .photo-band .card, .photo-band .step, .photo-band .callout, .photo-band .project-facts,
+  .photo-inset, .photo-inset figcaption { background: white; color: var(--ink); border-color: var(--line); text-shadow: none; }
+  .photo-band .card h3, .photo-band .step strong, .photo-band .callout h3 { color: var(--forest); }
+  .photo-band, .hero { padding: 20px 0; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+<header>
+  <div class="topline wrap">Praktyczny przewodnik · Centrum Wolontariatu „Granica”</div>
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">Dobre praktyki · osoby 60+</div>
+          <h1>Wolontariat senioralny blisko ludzi i przyrody</h1>
+          <p>Jak dzielić się doświadczeniem, działać razem w swojej okolicy i troszczyć się o lokalne środowisko — w swoim tempie i na własnych zasadach.</p>
+          <a class="download" href="katalog-wolontariat-senioralny.pdf" download="katalog-wolontariat-senioralny.pdf">Pobierz katalog PDF</a>
+          <div class="fileinfo">PDF · 16 stron · do pobrania</div>
+        </div>
+      </div>
+    </div>
+</header>
+<nav aria-label="Nawigacja po stronie">
+  <div class="wrap">
+    <a href="#wolontariat">Na czym polega</a>
+    <a href="#przyroda">Działania dla przyrody</a>
+    <a href="#zarzadzanie">Jak organizować</a>
+    <a href="#seniorzy">Jak dołączyć</a>
+    <a href="#projekt">O projekcie</a>
+  </div>
+</nav>
+<main id="tresc">
+  <div class="intro photo-band photo-intro">
+    <p><strong>Wolontariat to dobrowolne działanie, które ma sens dla Ciebie i dla innych.</strong> Nie trzeba mieć specjalistycznego wykształcenia ani świetnej kondycji. Można opowiadać, obserwować, organizować, pomagać w terenie albo po prostu zacząć od jednego spotkania.</p>
+  </div>
+
+  <section id="wolontariat" class="section photo-band photo-wolontariat">
+    <h2>Na czym polega wolontariat senioralny?</h2>
+    <p class="section-lead">To zaangażowanie osób starszych w działania społeczne na równych zasadach. Senior może być wolontariuszem, inicjatorem, ekspertem, liderem zespołu — i współdecydować o tym, co dzieje się w jego okolicy.</p>
+    <div class="cards">
+      <article class="card"><div class="number">1</div><h3>Dobrowolnie</h3><p>Sam wybierasz temat, zakres i czas. Możesz dołączyć jednorazowo albo regularnie.</p></article>
+      <article class="card"><div class="number">2</div><h3>Nieodpłatnie, ale nie „bez kosztów”</h3><p>Praca wolontariacka nie jest wynagrodzeniem. Organizacja powinna jednak jasno uzgodnić bezpieczeństwo, ubezpieczenie i zasady zwrotu kosztów.</p></article>
+      <article class="card"><div class="number">3</div><h3>W partnerstwie</h3><p>Organizacja zapewnia konkretny opis zadania, koordynatora, instruktaż i możliwość zgłoszenia potrzeby lub problemu.</p></article>
+      <article class="card"><div class="number">4</div><h3>Na miarę możliwości</h3><p>Rola może być terenowa, siedząca, telefoniczna, edukacyjna lub organizacyjna. Można ustalić przerwy i dostosowania.</p></article>
+    </div>
+  </section>
+
+  <section id="przyroda" class="section photo-band photo-przyroda">
+    <h2>Wolontariat na rzecz przyrody</h2>
+    <p class="section-lead">Lokalna wiedza i troska mieszkańców pomagają zauważać zmiany, przekazywać informacje i angażować sąsiadów. Każde działanie w terenie należy wcześniej uzgodnić z właścicielem lub zarządcą miejsca.</p>
+    <div class="cards">
+      <article class="card"><h3>Obserwuj i dokumentuj</h3><p>Notuj zmiany na znanej ścieżce, obserwuj kwitnienie z wyznaczonego miejsca, twórz mapę lokalnych drzew lub wspomnienia o dawnym krajobrazie.</p></article>
+      <article class="card"><h3>Opowiadaj i zapraszaj</h3><p>Prowadź krótki spacer, opowiedz o historii okolicy, przygotuj opis przyrodniczego punktu lub zaproś sąsiadów do wspólnej akcji.</p></article>
+      <article class="card"><h3>Dbaj o przestrzeń wspólną</h3><p>Weź udział w uzgodnionych porządkach, zgłoś problem zarządcy lub pomóż sprawdzić, czy lokalna trasa jest dostępna i bezpieczna.</p></article>
+      <article class="card"><h3>Wybierz rolę dopasowaną do siebie</h3><p>Możesz robić notatki, dokumentować, pomagać organizacyjnie albo uczestniczyć w krótkiej aktywności terenowej z przerwami.</p></article>
+      <div class="callout wide"><h3>Bezpieczeństwo i szacunek dla przyrody</h3><p>Nie przenoś zwierząt ani gniazd, nie tnij roślin i nie wchodź do wrażliwych siedlisk bez uzgodnień i specjalistycznego nadzoru. Przy działaniach terenowych zaplanuj pogodę, trasę, wodę, odpoczynek, kontakt awaryjny i sposób przekazania zebranych odpadów.</p></div>
+    </div>
+  </section>
+
+  <section id="zarzadzanie" class="section photo-band photo-zarzadzanie">
+    <h2>Jak dobrze zarządzać wolontariatem?</h2>
+    <p class="section-lead">Dobra współpraca nie zaczyna się od listy osób do zadań, lecz od potrzeby, jasnych ustaleń i rozmowy z ludźmi, którzy chcą działać.</p>
+    <div class="steps">
+      <div class="step"><strong>1. Rozpoznaj potrzebę</strong>Zapytaj mieszkańców i partnerów, co warto zmienić.</div>
+      <div class="step"><strong>2. Opisz zadanie</strong>Cel, czas, miejsce, obowiązki, dostępność i ryzyka.</div>
+      <div class="step"><strong>3. Dopasuj osobę</strong>Uwzględnij zainteresowania, preferencje i potrzebne wsparcie.</div>
+      <div class="step"><strong>4. Przygotuj działanie</strong>Uzgodnij zasady, koordynatora, instruktaż i bezpieczeństwo.</div>
+      <div class="step"><strong>5. Wspieraj w trakcie</strong>Bądź dostępny, reaguj na trudności i szanuj ustalone granice.</div>
+      <div class="step"><strong>6. Podsumuj</strong>Zapytaj, co się sprawdziło i co należy poprawić.</div>
+      <div class="step"><strong>7. Doceniaj</strong>Pokaż konkretny rezultat i podziękuj za wniesiony wkład.</div>
+      <div class="step"><strong>8. Daj wybór</strong>Możliwość zmiany roli, przerwy lub zakończenia współpracy jest ważna.</div>
+    </div>
+  </section>
+
+  <section id="seniorzy" class="section photo-band photo-seniorzy">
+    <h2>Jak dołączyć do wolontariatu w swojej okolicy?</h2>
+    <p class="section-lead">Nie musisz od razu deklarować wielu godzin. Zacznij od rozmowy i sprawdź, czy dana propozycja jest dla Ciebie.</p>
+    <figure class="photo-inset">
+      <img src="assets/photos/senior-cyclist.jpg" alt="Starsza osoba jedzie na rowerze w parku." loading="lazy">
+      <figcaption>Ruch na świeżym powietrzu dopasowany do własnego tempa.</figcaption>
+    </figure>
+    <ol class="checklist">
+      <li><strong>Wybierz coś, co jest Ci bliskie:</strong> przyroda, sąsiedztwo, kultura, edukacja albo organizowanie spotkań.</li>
+      <li><strong>Zapytaj lokalnie:</strong> w Centrum Wolontariatu „Granica”, bibliotece, domu kultury, urzędzie gminy lub organizacji społecznej.</li>
+      <li><strong>Zapytaj o szczegóły:</strong> ile trwa zadanie, kto je koordynuje, jak wygląda dojazd, przerwy, ubezpieczenie i ewentualny zwrot kosztów?</li>
+      <li><strong>Powiedz, czego potrzebujesz:</strong> krótszego czasu, spokojniejszego tempa, pracy w parze, siedzącej roli lub wsparcia w dojeździe.</li>
+      <li><strong>Spróbuj jednorazowo:</strong> pojedynczy spacer lub spotkanie to dobry sposób, by poznać ludzi i sprawdzić, czy chcesz kontynuować.</li>
+    </ol>
+    <div class="callout"><h3>Masz prawo do jasnych zasad</h3><p>Możesz odmówić zadania, które nie odpowiada ustaleniom, poprosić o wyjaśnienie i zakończyć udział. Wolontariat powinien być dobrowolny i bezpieczny — bez presji i bez niejasnych zobowiązań.</p></div>
+  </section>
+
+  <section class="section photo-band photo-organizacje">
+    <h2>Wskazówki dla organizacji współpracujących z seniorami</h2>
+    <div class="cards">
+      <article class="card"><h3>Zapraszaj bez stereotypów</h3><p>Nie zakładaj, że wszyscy seniorzy mają podobne potrzeby, sprawność lub umiejętności cyfrowe.</p></article>
+      <article class="card"><h3>Ułatw udział</h3><p>Stosuj czytelne ogłoszenia, podawaj telefon i dokładne informacje o miejscu, czasie, dojeździe i kosztach.</p></article>
+      <article class="card"><h3>Zadbaj o bezpieczeństwo</h3><p>Oceń ryzyko, przygotuj instruktaż i plan awaryjny. Nie zlecaj zadań wymagających nieuzgodnionych kwalifikacji.</p></article>
+      <article class="card"><h3>Włączaj w decyzje</h3><p>Proś wolontariuszy o pomysły i informację zwrotną. Współtworzenie buduje poczucie wpływu i odpowiedzialność.</p></article>
+    </div>
+  </section>
+
+  <section id="projekt" class="section photo-band photo-projekt">
+    <h2>O projekcie i Centrum Wolontariatu</h2>
+    <p class="section-lead">Strona powstała w nawiązaniu do projektu „Cudze chwalicie – swego nie znacie” i planowanego Centrum Wolontariatu w Domu Pracy Twórczej „Granica”.</p>
+    <dl class="project-facts">
+      <div><dt>Organizacja</dt><dd>Stowarzyszenie Oś</dd></div>
+      <div><dt>Miejsce</dt><dd>Dom Pracy Twórczej „Granica”</dd></div>
+      <div><dt>Adres</dt><dd>Józefów 19, 05-085 Kampinos</dd></div>
+      <div><dt>Program</dt><dd>„Aktywni+” 2021–2025, edycja 2025</dd></div>
+      <div><dt>Uczestnicy projektu</dt><dd>200 kobiet i mężczyzn w wieku 60+</dd></div>
+    </dl>
+  </section>
+
+  <section class="section photo-band photo-kpn">
+    <h2>Zadbaj o Kampinos — działaj razem z Parkiem</h2>
+    <p class="section-lead">Sprzątanie w parku narodowym najlepiej organizować we współpracy z jego służbami. Park wskaże, gdzie pomoc jest potrzebna, jak bezpiecznie zebrać odpady i co zrobić z nimi po akcji.</p>
+    <div class="cards">
+      <article class="card">
+        <h3>Pomysły na wolontariat w KPN</h3>
+        <p>Kampinoski Park Narodowy wymienia w ofercie dla grup m.in. prace szkółkarskie, zwalczanie inwazyjnych gatunków roślin oraz sprzątanie śmieci. Zapytaj Park o aktualne terminy i możliwość udziału grupy seniorów.</p>
+        <p><a href="https://kampn.gov.pl/wolontariat-dla-firm">Sprawdź wolontariat dla grup i firm w KPN</a></p>
+      </article>
+      <article class="card">
+        <h3>Dołącz do akcji</h3>
+        <p>Park publikuje informacje o wolontariacie i dostępnych akcjach. Jeśli nie ma aktualnego naboru, sprawdź ponownie później lub skontaktuj się bezpośrednio z Parkiem.</p>
+        <p><a href="https://kampn.gov.pl/informacje-ogolne-wolontariat">Informacje o wolontariacie w KPN</a><br>
+        <a href="https://kampn.gov.pl/akcje-wolontariackie">Aktualne akcje wolontariackie</a></p>
+      </article>
+      <article class="card wide">
+        <h3>Jak przygotować bezpieczne sprzątanie?</h3>
+        <ol class="checklist">
+          <li>Uzgodnij z Parkiem teren, termin, wielkość grupy i zakres pracy.</li>
+          <li>Zapytaj o rękawice, worki, odbiór odpadów, trasę, przerwy i osobę do kontaktu.</li>
+          <li>Zbieraj tylko odpady wskazane przez organizatora. Nie dotykaj szkła, igieł ani nieznanych substancji — zgłoś je opiekunowi akcji.</li>
+          <li>Pozostań na wyznaczonej trasie i stosuj się do bieżących komunikatów oraz regulaminu Parku.</li>
+        </ol>
+        <p><a href="https://kampn.gov.pl/pliki-do-pobrania/otworz/27d198f7-6c3a-432b-86d5-422f2ceb1f31.pdf">Regulamin udostępniania Kampinoskiego Parku Narodowego</a> ·
+        <a href="https://kampn.gov.pl/komunikaty-turystyczne">Aktualne komunikaty turystyczne KPN</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="end-cta photo-band photo-cta" aria-label="Pobierz pełny katalog">
+    <h2>Chcesz poznać szczegóły?</h2>
+    <p>W pełnym katalogu znajdziesz praktyczny model zarządzania wolontariatem, propozycje działań dla przyrody, zasady bezpieczeństwa i kartę zadania do wykorzystania.</p>
+    <a class="download" href="katalog-wolontariat-senioralny.pdf" download="katalog-wolontariat-senioralny.pdf">Pobierz pełny katalog PDF</a>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    Materiał informacyjny · Wolontariat senioralny blisko ludzi i przyrody · 2 grudnia 2026
+    <details>
+      <summary>Źródła i licencje fotografii</summary>
+      <p>Zdjęcia Puszczy Kampinoskiej są wskazane osobno. Pozostałe fotografie mają charakter ilustracyjny i nie przedstawiają działań zrealizowanych w Kampinoskim Parku Narodowym.</p>
+      <ul class="sources">
+        <li><a href="https://commons.wikimedia.org/wiki/File:Kampinos_Forest_-_panoramio.jpg">Puszcza Kampinoska, Aga Viburno</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>; kadrowanie do tła.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Kampinoski_Park_Narodowy_-_Opale%C5%84_glade.jpg">Polana Opaleń, Kocio</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>; kadrowanie do tła.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Kampinoski_Park_Narodowy_01.jpg">Kampinoski Park Narodowy, FrDr</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; kadrowanie do tła.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Volunteers_arrive_at_clean-up-site_(46887150094).jpg">Akcja porządkowa, San Bernardino National Forest / Zach Behrens</a> · domena publiczna.</li>
+        <li><a href="https://unsplash.com/photos/a-group-of-people-playing-a-game-of-chess-u5pVWC-NeYQ">Seniorzy podczas gry w szachy plenerowe, Dominic Kurniawan Suryaputra</a> · <a href="https://unsplash.com/license">licencja Unsplash</a>.</li>
+        <li><a href="https://unsplash.com/photos/elderly-person-rides-bicycle-near-stone-stairs-and-concrete-stairs-ioQBdQMEJZI">Senior na rowerze, SnowyAlex</a> · <a href="https://unsplash.com/license">licencja Unsplash</a>.</li>
+        <li><a href="https://unsplash.com/photos/an-older-woman-reads-a-book-on-a-park-bench-LQZOiWMRKeM">Seniorka czytająca na ławce, Yurii Hetsko</a> · <a href="https://unsplash.com/license">licencja Unsplash</a>.</li>
+      </ul>
+    </details>
+  </div>
+</footer>
+</body>
+</html>
